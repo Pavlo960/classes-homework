@@ -9,10 +9,14 @@ class Rectangle:
     """
 
     def __init__(self, width, height):
-        pass  # delete this line and write your code
+        self.width = width
+        self.height = height
+
 
     def area(self):
-        pass  # delete this line and write your code
+        area = self.width * self.height
+        return area
 
     def perimeter(self):
-        pass  # delete this line and write your code
+        perimeter = 2 * (self.width + self.height)
+        return perimeter
